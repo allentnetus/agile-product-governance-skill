@@ -1,0 +1,4 @@
+interface:
+  display_name: "敏捷产品研发治理"
+  short_description: "为不同项目按风险、不确定性与依赖裁剪敏捷产品研发治理方案"
+  default_prompt: "Use $agile-product-governance to design a tailored agile product and delivery governance model for this project."
